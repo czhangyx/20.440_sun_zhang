@@ -6,21 +6,21 @@ Inflammatory bowel disease (IBD), including Crohn’s disease (CD) and ulcerativ
 This repository contains the notebook, source data, and generated figures for our course project analyzing host–microbiome contributions to inflammatory bowel disease (IBD).  
 
 ## Repository contents
-.
-├── README.md
-├── main.ipynb
-├── data/
-│   ├── hmp2_metadata_2018-08-20.csv
-│   ├── host_tx_counts.tsv
-│   ├── taxonomic_profiles.tsv
-│   └── pathabundances_3.tsv
-└── figures/
-    ├── 1a.png
-    ├── 1b.png
-    ├── 2.png
-    ├── 3a.png
-    ├── 3b.png
-    └── 4.png
+.  
+├── README.md  
+├── main.ipynb  
+├── data/  
+│   ├── hmp2_metadata_2018-08-20.csv  
+│   ├── host_tx_counts.tsv  
+│   ├── taxonomic_profiles.tsv  
+│   └── pathabundances_3.tsv  
+└── figures/  
+    ├── 1a.png  
+    ├── 1b.png  
+    ├── 2.png  
+    ├── 3a.png  
+    ├── 3b.png  
+    └── 4.png  
 
 All analyses are contained in `main.ipynb`. The notebook performs the following steps:
 1. Load and cleanup data
@@ -30,6 +30,7 @@ All analyses are contained in `main.ipynb`. The notebook performs the following 
 5. Compare host vs microbial structure using PCA
 6. Train and fit random forest classifiers using host, microbial, and combined feature sets
 7. Test associations between selected microbial pathways and host inflammation
+
 To reproduce the results, simply clone the repository as-is and run all cells in the main jupyter notebook in order. The notebook will generate the figures and save them to the figures/ directory if the save paths are configured accordingly.
 
 ## Requirements
@@ -48,6 +49,7 @@ All data files were obtained from the [IBD Multi’omics Database (IBDMDB)](http
 - host_tx_counts.tsv
 - taxonomic_profiles.tsv
 - pathabundances_3.tsv
+
 These files were used exactly as input to the notebook.
 
 ## Reference
